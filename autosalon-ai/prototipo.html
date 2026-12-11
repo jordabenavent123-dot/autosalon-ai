@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototipo y demo · AutoSalon AI</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav><div class="wrap"><b>AUTOSALON AI</b>
+<a href="index.html">Inicio</a><a href="mercado.html">Mercado</a><a href="solucion.html">Solución</a><a href="prototipo.html" class="on">Prototipo</a><a href="viabilidad.html">Viabilidad</a><a href="como-se-hizo.html">Cómo se hizo</a><a href="contacto.html">Contacto</a></div></nav>
+<main>
+<section id="demo" class="dark"><div class="wrap">
+<div class="eyebrow">Prototipo interactivo</div>
+<h2>Demo del agente · Peluquería Raquel Climent</h2><hr class="rule">
+<p>Habla con el asistente como si fueras un cliente: escribe tu mensaje o pulsa las sugerencias. En el canal «Llamada» también puedes usar el micrófono (en navegadores compatibles, como Chrome) y activar la voz del asistente. Es una simulación: el asistente funciona con reglas programadas, no con IA real, pero sigue el flujo real de una reserva.</p>
+<div class="tabs">
+<button class="tab on" id="tChat">💬 Chat WhatsApp</button>
+<button class="tab" id="tCall">📞 Llamada</button>
+<button class="btn" id="try">✍️ Probar tú mismo (reiniciar)</button>
+<button class="btn ghost" id="play">▶ Ver ejemplo</button>
+<label><input type="checkbox" id="voz"> 🔊 Voz (en llamada)</label>
+</div>
+<p class="hint">Prueba: «quiero un tinte el jueves por la tarde» · «¿qué horario tenéis?» · «cancelar mi cita» · «hablar con una persona» · o pide una cita para una boda.</p>
+<div class="steps">
+<div class="step" id="s1"><b>01 Contacto</b>Escribe o llama</div>
+<div class="step" id="s2"><b>02 Comprensión</b>Servicio y hueco</div>
+<div class="step" id="s3"><b>03 Reserva</b>Directa en agenda</div>
+<div class="step" id="s4"><b>04 Confirmación</b>SMS al cliente</div>
+</div>
+<div class="demo">
+<div class="phone"><div class="phead" id="phead">Peluquería Raquel Climent · asistente virtual</div><div class="msgs" id="msgs"></div>
+<div class="chips" id="chips"></div>
+<form class="inp" id="inp" autocomplete="off"><input id="txt" type="text" placeholder="Escribe tu mensaje…" aria-label="Tu mensaje"><button id="mic" type="button" title="Hablar" style="display:none">🎤</button><button id="sendBtn" type="submit" title="Enviar">➤</button></form></div>
+<div>
+<div class="agenda" style="color:var(--ink)"><b>Agenda de Raquel</b> <span style="float:right;font-size:.8rem">Semana del 2 al 6 de noviembre</span>
+<table id="ag"></table>
+<small>Gris: ocupado · Rayas: cerrado · Naranja: nueva cita</small></div>
+<div class="sms" id="sms" style="color:var(--ink)"></div>
+</div></div>
+
+<h3 style="margin-top:40px">Vídeo de la demo</h3>
+<video controls preload="metadata" src="media/AutoSalon_AI_demo_video.mp4">Tu navegador no puede reproducir el vídeo.</video>
+<p style="font-size:.85rem;opacity:.8">El vídeo está en media/AutoSalon_AI_demo_video.mp4. Si no se reproduce, abre la web desde un servidor local (ver README).</p>
+</div></section>
+</main>
+<div class="pager"><a href="solucion.html">← Solución</a><a href="viabilidad.html">Viabilidad →</a></div>
+<footer>AutoSalon AI · Voz y chat para pymes de estética · Proyecto académico</footer>
+<script src="js/agent.js" defer></script>
+<script src="js/demo.js" defer></script>
+</body>
+</html>
