@@ -1,5 +1,15 @@
-// Menú móvil: desplaza la barra para que se vea el apartado actual
+// Menú desplegable del móvil (botón ☰ arriba a la izquierda)
 (function () {
-  var bar = document.querySelector('nav .wrap'), a = document.querySelector('nav a.on');
-  if (bar && a) bar.scrollLeft = a.offsetLeft - (bar.clientWidth - a.offsetWidth) / 2;
+  var nav = document.querySelector('nav'), btn = nav && nav.querySelector('.burger');
+  if (!btn) return;
+  function set(open) {
+    nav.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+    btn.textContent = open ? '✕' : '☰';
+  }
+  btn.addEventListener('click', function () { set(!nav.classList.contains('open')); });
+  document.addEventListener('click', function (e) { if (!nav.contains(e.target)) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 760) set(false); });
 })();

@@ -84,6 +84,9 @@ nav a.on{font-weight:700;opacity:1;border-bottom:2px solid var(--amber)}
 .pager{display:flex;justify-content:space-between;gap:12px;padding:26px 20px;max-width:1050px;margin:0 auto;width:100%}
 .pager a{color:var(--green);font-weight:700;text-decoration:none}.pager a:hover{text-decoration:underline}
 
+/* MENÚ */
+.burger{display:none}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px}
 /* MÓVIL */
 html{-webkit-text-size-adjust:100%}
 .demo>*{min-width:0}
@@ -91,10 +94,13 @@ html{-webkit-text-size-adjust:100%}
 @media (max-width:760px){
  section{padding:40px 0}
  .wrap{padding:0 16px}
- nav .wrap{flex-wrap:nowrap;overflow-x:auto;gap:0 18px;padding:4px 16px;scrollbar-width:none}
- nav .wrap::-webkit-scrollbar{display:none}
- nav b{display:none}
- nav a{white-space:nowrap;padding:10px 0;font-size:.95rem}
+ nav .wrap{flex-wrap:nowrap;gap:0 10px;padding:4px 16px}
+ .burger{display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin-left:-10px;border:0;background:transparent;color:#fff;font-size:1.7rem;line-height:1;cursor:pointer}
+ nav b{margin-right:0;font-size:.95rem}
+ .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;flex-wrap:nowrap;gap:0;background:var(--green);padding:4px 16px 12px;box-shadow:0 12px 20px rgba(0,0,0,.3)}
+ nav.open .links{display:flex}
+ nav a{padding:14px 4px;font-size:1.05rem;border-bottom:1px solid rgba(255,255,255,.18)}
+ nav a.on{color:var(--amber);border-bottom:2px solid var(--amber)}
  h1{font-size:2.1rem}
  h2{font-size:1.6rem}
  .hero p.lead{font-size:1.1rem}

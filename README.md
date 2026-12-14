@@ -17,7 +17,7 @@ autosalon-ai/
 ├── js/agent.js         # Motor de conversación de la demo (reglas, sin IA real)
 ├── js/demo.js          # Interfaz de la demo (solo prototipo.html)
 ├── js/contact.js       # Formulario (solo contacto.html)
-├── js/nav.js           # Menú deslizable en el móvil
+├── js/nav.js           # Menú desplegable (☰) en el móvil
 ├── media/AutoSalon_AI_demo_video.mp4          # Grabación de la demo (prototipo.html)
 ├── media/AutoSalon_AI_video_presentacion.mp4  # Vídeo de presentación (index.html)
 ├── server.py           # Servidor local opcional (Python 3)
