@@ -83,3 +83,34 @@ nav a.on{font-weight:700;opacity:1;border-bottom:2px solid var(--amber)}
 .linkcard .go{color:var(--terra);font-weight:700}
 .pager{display:flex;justify-content:space-between;gap:12px;padding:26px 20px;max-width:1050px;margin:0 auto;width:100%}
 .pager a{color:var(--green);font-weight:700;text-decoration:none}.pager a:hover{text-decoration:underline}
+
+/* MÓVIL */
+html{-webkit-text-size-adjust:100%}
+.demo>*{min-width:0}
+.pager{flex-wrap:wrap}
+@media (max-width:760px){
+ section{padding:40px 0}
+ .wrap{padding:0 16px}
+ nav .wrap{flex-wrap:nowrap;overflow-x:auto;gap:0 18px;padding:4px 16px;scrollbar-width:none}
+ nav .wrap::-webkit-scrollbar{display:none}
+ nav b{display:none}
+ nav a{white-space:nowrap;padding:10px 0;font-size:.95rem}
+ h1{font-size:2.1rem}
+ h2{font-size:1.6rem}
+ .hero p.lead{font-size:1.1rem}
+ .hero .btn,.hero .btn.alt{display:block;text-align:center;margin:10px 0 0}
+ .card{padding:16px}
+ .big{font-size:2.6rem}
+ .tab,.tabs .btn{flex:1 1 140px;text-align:center}
+ .hint{font-size:.82rem}
+ .phone{width:100%;max-width:440px;margin:0 auto;height:540px;height:min(78svh,560px)}
+ .inp input{font-size:16px}
+ .chips button{padding:8px 12px;font-size:.82rem}
+ .agenda td,.agenda th{font-size:.7rem}
+ .bars{height:160px}
+ .pager{padding:20px 16px}
+ details.code{padding:8px 10px}
+ pre{font-size:.72rem;max-height:340px}
+ p code,li code,.card code{overflow-wrap:anywhere}
+}
+@media (max-width:380px){.steps{grid-template-columns:1fr}}

@@ -13,7 +13,7 @@
 <section id="como"><div class="wrap">
 <div class="eyebrow">Documentación técnica</div>
 <h2>Cómo hemos hecho esta web y la demo</h2><hr class="rule">
-<p>Esta web es un <b>proyecto estático multipágina</b>: una página por apartado (<code>index.html</code>, <code>mercado.html</code>, <code>solucion.html</code>, <code>prototipo.html</code>, <code>viabilidad.html</code>, <code>como-se-hizo.html</code> y <code>contacto.html</code>), un CSS común (<code>css/style.css</code>), tres scripts (<code>js/agent.js</code>, <code>js/demo.js</code> y <code>js/contact.js</code>) y la carpeta <code>media/</code> con el vídeo. Usa HTML, CSS y JavaScript puro, sin librerías, base de datos ni servicios externos, así que funciona en cualquier servidor web local, incluso sin conexión. Se ha creado con ayuda de Claude (IA) a partir de los documentos del proyecto.</p>
+<p>Esta web es un <b>proyecto estático multipágina</b>: una página por apartado (<code>index.html</code>, <code>mercado.html</code>, <code>solucion.html</code>, <code>prototipo.html</code>, <code>viabilidad.html</code>, <code>como-se-hizo.html</code> y <code>contacto.html</code>), un CSS común (<code>css/style.css</code>), cuatro scripts (<code>js/agent.js</code>, <code>js/demo.js</code>, <code>js/contact.js</code> y <code>js/nav.js</code> para el menú del móvil) y la carpeta <code>media/</code> con el vídeo. Usa HTML, CSS y JavaScript puro, sin librerías, base de datos ni servicios externos, así que funciona en cualquier servidor web local, incluso sin conexión. Se ha creado con ayuda de Claude (IA) a partir de los documentos del proyecto.</p>
 <div class="grid">
 <div class="card"><div class="num">1</div><h3>Lectura de la actividad</h3><p>Del enunciado de la Práctica 3 sacamos las secciones obligatorias: Inicio, Análisis de Mercado, Propuesta de Solución, Viabilidad y Plan de Implementación, y Contacto. Más el enlace al prototipo.</p></div>
 <div class="card"><div class="num">2</div><h3>Selección del contenido</h3><p>De la presentación y de la memoria extrajimos solo lo esencial: datos de mercado, propuesta, pasos, tecnología, cuentas, legal y Kit Digital. Frases cortas, tarjetas y cifras grandes.</p></div>
@@ -600,5 +600,6 @@ startInteractive();
 <div class="pager"><a href="viabilidad.html">← Viabilidad</a><a href="contacto.html">Contacto →</a></div>
 <footer>AutoSalon AI · Voz y chat para pymes de estética · Proyecto académico</footer>
 
+<script src="js/nav.js" defer></script>
 </body>
 </html>
